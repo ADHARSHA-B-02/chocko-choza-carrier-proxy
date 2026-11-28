@@ -1,0 +1,10 @@
+{
+  "name": "chocko-choza-carrier-proxy",
+  "version": "1.0.0",
+  "description": "Proxy for Chocko Choza carrier service to append store name to service_code and title",
+  "main": "api/carrier-rates.js",
+  "scripts": {
+    "start": "node api/carrier-rates.js"
+  },
+  "dependencies": {}
+}
